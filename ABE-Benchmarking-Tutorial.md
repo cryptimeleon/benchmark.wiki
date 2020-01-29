@@ -7,8 +7,6 @@ Specifically, any scheme which wants to use this benchmark must implement the `P
 
 The tutorial will first give an overview of the capabilities and java classes involved. It will then guide you through creating an example benchmark for the Large Universe CP-ABE scheme of Waters, 2011. The scheme itself is included in the `upb.crypto.craco` library. 
 
-I will assume you are using the IntelliJ IDEA Jave IDE. Of course, other IDEs such as eclipse should just work fine, but you may have to adapt some of the steps.
-
 ## An Overview
 
 The ABE benchmarking code is contained in the `test/java` folder of the project, in the `de.upb.crypto.craco.abe` package. Here, you can see a number of existing benchmarks for different ABE schemes included in the CRACO library, as well as a `generic` package. 
